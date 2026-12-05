@@ -1,18 +1,23 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#0d1913" />
-  <meta name="description" content="A fictional public archive receiving transmissions from the year 2126. A UI/UX concept for COGNEX Club, KVG College of Engineering by TEAM PRIME'S SULLIA." />
+  <meta name="description"
+    content="A fictional public archive receiving transmissions from the year 2126. A UI/UX concept for COGNEX Club, KVG College of Engineering by TEAM PRIME'S SULLIA." />
   <title>A Message From 2126 — Temporal Archive</title>
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=DM+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=DM+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
   <link rel="stylesheet" href="styles.css" />
   <script src="script.js" defer></script>
 </head>
+
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <div class="noise" aria-hidden="true"></div>
@@ -21,7 +26,8 @@
     <defs>
       <filter id="oceanRipple" x="-6%" y="-6%" width="112%" height="112%">
         <feTurbulence type="fractalNoise" baseFrequency="0.009 0.045" numOctaves="2" seed="5" result="noise">
-          <animate attributeName="baseFrequency" dur="7s" values="0.008 0.04;0.014 0.065;0.008 0.04" repeatCount="indefinite" />
+          <animate attributeName="baseFrequency" dur="7s" values="0.008 0.04;0.014 0.065;0.008 0.04"
+            repeatCount="indefinite" />
         </feTurbulence>
         <feDisplacementMap in="SourceGraphic" in2="noise" scale="10" xChannelSelector="R" yChannelSelector="G" />
       </filter>
@@ -35,7 +41,8 @@
         <span class="brand-name">Temporal Archive</span>
         <span class="brand-year">EST. 2026</span>
       </a>
-      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primaryNav"><span></span><span></span></button>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false"
+        aria-controls="primaryNav"><span></span><span></span></button>
       <nav class="primary-nav" id="primaryNav" aria-label="Main navigation">
         <a href="#incident">What happened</a>
         <a href="#archive">The files</a>
@@ -48,35 +55,44 @@
   <main id="main">
     <section class="hero shell" id="home">
       <div class="hero-copy reveal">
-        <div class="eyebrow"><span class="live-dot" aria-hidden="true"></span> Received 4 December 2026, from the year 2126.</div>
-        <h1>A MESSAGE<br/>FROM <em>2126</em></h1>
-        <p class="hero-description">A signal crossed a century to reach us. Someone is trying to say something, and what we do with it is still up to us.</p>
-        <blockquote class="hero-quote">“The future is not written yet. Every choice you make today can change the world someone inherits tomorrow.”</blockquote>
+        <div class="eyebrow"><span class="live-dot" aria-hidden="true"></span> Received 4 December 2026, from the year
+          2126.</div>
+        <h1>A MESSAGE<br />FROM <em>2126</em></h1>
+        <p class="hero-description">A signal crossed a century to reach us. Someone is trying to say something, and what
+          we do with it is still up to us.</p>
+        <blockquote class="hero-quote">“The future is not written yet. Every choice you make today can change the world
+          someone inherits tomorrow.”</blockquote>
         <div class="hero-countdown">
           <span class="countdown-number">36,469 days</span>
           <span class="countdown-label">until 11 October 2126, the day the message was sent.</span>
         </div>
         <div class="hero-actions">
-          <button class="button button-gold" id="decodeHero" type="button"><span class="button-icon" aria-hidden="true">⌁</span> Decode the first message <span class="button-arrow" aria-hidden="true">↗</span></button>
+          <button class="button button-gold" id="decodeHero" type="button"><span class="button-icon"
+              aria-hidden="true">⌁</span> Decode the first message <span class="button-arrow"
+              aria-hidden="true">↗</span></button>
           <a class="text-link" href="#archive">Read the recovered files <span aria-hidden="true">↓</span></a>
         </div>
-        <div class="hero-footnote"><span class="foot-line" aria-hidden="true"></span> A PUBLIC ARCHIVE FOR THE PEOPLE OF 2026</div>
+        <div class="hero-footnote"><span class="foot-line" aria-hidden="true"></span> A PUBLIC ARCHIVE FOR THE PEOPLE OF
+          2026</div>
       </div>
 
       <div class="hero-art reveal" aria-label="Editorial visual reconstruction of the temporal signal">
         <div class="art-grid" aria-hidden="true"></div>
-        <div class="coordinate coordinate-top" aria-hidden="true">12° 33' 09.0" N<br/>75° 23' 24.0" E</div>
+        <div class="coordinate coordinate-top" aria-hidden="true">12° 33' 09.0" N<br />75° 23' 24.0" E</div>
         <div class="portal-wrap" aria-hidden="true">
           <div class="portal portal-outer"></div>
           <div class="portal portal-mid"></div>
           <div class="portal portal-inner"></div>
           <div class="portal-core"><span class="core-orbit"></span><span class="core-light"></span></div>
-          <div class="orbit-point orbit-point-one"></div><div class="orbit-point orbit-point-two"></div>
+          <div class="orbit-point orbit-point-one"></div>
+          <div class="orbit-point orbit-point-two"></div>
           <div class="scan-beam"></div>
         </div>
-        <div class="art-caption"><span class="caption-index">FIG. 01</span><span>VISUAL RECONSTRUCTION<br/>OF THE TEMPORAL SIGNAL</span></div>
+        <div class="art-caption"><span class="caption-index">FIG. 01</span><span>VISUAL RECONSTRUCTION<br />OF THE
+            TEMPORAL SIGNAL</span></div>
         <div class="signal-window">
-          <div class="signal-window-head"><span><i class="tiny-dot" aria-hidden="true"></i> SIGNAL LOCKED</span><span class="mono">CH. 07 / 26</span></div>
+          <div class="signal-window-head"><span><i class="tiny-dot" aria-hidden="true"></i> SIGNAL LOCKED</span><span
+              class="mono">CH. 07 / 26</span></div>
           <div class="waveform" aria-label="Animated signal waveform" role="img">
             <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
           </div>
@@ -88,20 +104,27 @@
     </section>
 
     <section class="ticker" aria-label="Signal status">
-      <div class="ticker-track"><span>THE SIGNAL IS REAL <b>✳</b> ORIGIN: 11 OCTOBER 2126 <b>✳</b> 3 OF 18 FILES READABLE <b>✳</b> THE FUTURE IS NOT FIXED <b>✳</b> </span><span aria-hidden="true">THE SIGNAL IS REAL <b>✳</b> ORIGIN: 11 OCTOBER 2126 <b>✳</b> 3 OF 18 FILES READABLE <b>✳</b> THE FUTURE IS NOT FIXED <b>✳</b> </span></div>
+      <div class="ticker-track"><span>THE SIGNAL IS REAL <b>✳</b> ORIGIN: 11 OCTOBER 2126 <b>✳</b> 3 OF 18 FILES
+          READABLE <b>✳</b> THE FUTURE IS NOT FIXED <b>✳</b> </span><span aria-hidden="true">THE SIGNAL IS REAL <b>✳</b>
+          ORIGIN: 11 OCTOBER 2126 <b>✳</b> 3 OF 18 FILES READABLE <b>✳</b> THE FUTURE IS NOT FIXED <b>✳</b> </span>
+      </div>
     </section>
 
     <section class="section incident-section" id="incident">
       <div class="shell incident-layout">
-        <div class="section-aside reveal"><span class="section-number">01 / WHAT HAPPENED</span><span class="vertical-note">A MOMENT THAT CHANGED THE RECORD</span></div>
+        <div class="section-aside reveal"><span class="section-number">01 / WHAT HAPPENED</span><span
+            class="vertical-note">A MOMENT THAT CHANGED THE RECORD</span></div>
         <div class="incident-content reveal">
           <p class="overline">THE INCIDENT</p>
           <h2>At 03:17 the instruments stopped <span>agreeing with each other.</span></h2>
           <div class="incident-columns">
-            <p class="lead-copy">It began as a pulse beneath the noise of deep space. Then came a timestamp no instrument could explain: <strong>11 October 2126.</strong></p>
+            <p class="lead-copy">It began as a pulse beneath the noise of deep space. Then came a timestamp no
+              instrument could explain: <strong>11 October 2126.</strong></p>
             <div class="body-copy">
-              <p>A research station had received a structured message from exactly one century ahead. No known satellite. No registered spacecraft. No explanation.</p>
-              <p>We opened the archive to the public because a message about humanity shouldn't belong to one institution alone.</p>
+              <p>A research station had received a structured message from exactly one century ahead. No known
+                satellite. No registered spacecraft. No explanation.</p>
+              <p>We opened the archive to the public because a message about humanity shouldn't belong to one
+                institution alone.</p>
             </div>
           </div>
           <div class="incident-stamp">
@@ -122,8 +145,12 @@
     <section class="section archive-section" id="archive">
       <div class="shell">
         <div class="archive-heading reveal">
-          <div><span class="section-number">02 / THE FILES</span><p class="overline">RECOVERED FILES</p><h2>Three files <span>we can read.</span></h2></div>
-          <p class="archive-intro">The other fifteen are still noise. Each of these shows a different part of the future that was sent back to us.</p>
+          <div><span class="section-number">02 / THE FILES</span>
+            <p class="overline">RECOVERED FILES</p>
+            <h2>Three files <span>we can read.</span></h2>
+          </div>
+          <p class="archive-intro">The other fifteen are still noise. Each of these shows a different part of the future
+            that was sent back to us.</p>
         </div>
 
         <div class="archive-grid">
@@ -139,7 +166,8 @@
               <div class="card-meta"><span>Earth, 87% decoded.</span></div>
               <h3>The Last Blue Ocean.</h3>
               <p>A warning from a world that learned the value of every drop too late.</p>
-              <button class="card-link open-file" data-file="ocean" type="button">Read the recovered fragment. <span>↗</span></button>
+              <button class="card-link open-file" data-file="ocean" type="button">Read the recovered fragment.
+                <span>↗</span></button>
             </div>
           </article>
 
@@ -158,7 +186,8 @@
               <div class="card-meta"><span>Science, 64% decoded.</span></div>
               <h3>The Memory Engine.</h3>
               <p>A discovery that changed how people keep knowledge, identity and memory.</p>
-              <button class="card-link open-file" data-file="memory" type="button">Read the recovered fragment. <span>↗</span></button>
+              <button class="card-link open-file" data-file="memory" type="button">Read the recovered fragment.
+                <span>↗</span></button>
             </div>
           </article>
 
@@ -177,21 +206,33 @@
               <div class="card-meta"><span>Humanity, 92% decoded.</span></div>
               <h3>The Last Question.</h3>
               <p>A personal message asking what progress should never make us forget.</p>
-              <button class="card-link open-file" data-file="humanity" type="button">Read the recovered fragment. <span>↗</span></button>
+              <button class="card-link open-file" data-file="humanity" type="button">Read the recovered fragment.
+                <span>↗</span></button>
             </div>
           </article>
         </div>
-        <div class="archive-bottom reveal"><span class="mono">READABLE SO FAR: 3 OF 18 FILES</span><span class="archive-rule"></span><span class="mono">THE OTHER FIFTEEN ARE STILL NOISE</span></div>
+        <div class="archive-bottom reveal"><span class="mono">READABLE SO FAR: 3 OF 18 FILES</span><span
+            class="archive-rule"></span><span class="mono">THE OTHER FIFTEEN ARE STILL NOISE</span></div>
       </div>
     </section>
 
     <section class="section timeline-section" id="timeline">
       <div class="shell timeline-layout">
-        <div class="timeline-copy reveal"><span class="section-number">03 / TIMELINE</span><p class="overline">INTERACTIVE TIMELINE</p><h2>A century <em>between us.</em></h2><p>Move through the years to see milestones mentioned in the files. They are fictional projections, not predictions.</p><div class="timeline-legend"><span><i class="legend-dot dot-past"></i> OUR PRESENT</span><span><i class="legend-dot dot-future"></i> THEIR RECORD</span></div></div>
+        <div class="timeline-copy reveal"><span class="section-number">03 / TIMELINE</span>
+          <p class="overline">INTERACTIVE TIMELINE</p>
+          <h2>A century <em>between us.</em></h2>
+          <p>Move through the years to see milestones mentioned in the files. They are fictional projections, not
+            predictions.</p>
+          <div class="timeline-legend"><span><i class="legend-dot dot-past"></i> OUR PRESENT</span><span><i
+                class="legend-dot dot-future"></i> THEIR RECORD</span></div>
+        </div>
         <div class="timeline-console reveal">
-          <div class="console-top"><span class="mono">TEMPORAL NAVIGATOR / V.01</span><span class="console-state"><i aria-hidden="true"></i> CONNECTION STABLE</span></div>
-          <div class="timeline-year"><span class="year-label">SELECTED YEAR</span><strong id="selectedYear">2026</strong><span class="year-caption" id="yearCaption">THE SIGNAL ARRIVES</span></div>
-          <input type="range" min="2026" max="2126" step="1" value="2026" id="yearSlider" aria-label="Explore years between 2026 and 2126" />
+          <div class="console-top"><span class="mono">TEMPORAL NAVIGATOR / V.01</span><span class="console-state"><i
+                aria-hidden="true"></i> CONNECTION STABLE</span></div>
+          <div class="timeline-year"><span class="year-label">SELECTED YEAR</span><strong
+              id="selectedYear">2026</strong><span class="year-caption" id="yearCaption">THE SIGNAL ARRIVES</span></div>
+          <input type="range" min="2026" max="2126" step="1" value="2026" id="yearSlider"
+            aria-label="Explore years between 2026 and 2126" />
           <div class="range-labels"><span>2026 / NOW</span><span>2126 / ORIGIN</span></div>
           <div class="timeline-milestones" role="group" aria-label="Jump to milestone year">
             <button type="button" class="milestone-btn active" data-year="2026">2026</button>
@@ -200,19 +241,47 @@
             <button type="button" class="milestone-btn" data-year="2100">2100</button>
             <button type="button" class="milestone-btn" data-year="2126">2126</button>
           </div>
-          <div class="timeline-event"><span class="event-index" id="eventIndex">EVENT 01</span><div><h3 id="eventTitle">The first signal</h3><p id="eventDescription">A message arrives from a century ahead. The Temporal Archive opens its doors to the world.</p></div></div>
-          <div class="timeline-console-foot"><span class="mono">TEMPORAL DISTANCE</span><strong id="distanceValue">100 YEARS TO ORIGIN</strong></div>
+          <div class="timeline-event"><span class="event-index" id="eventIndex">EVENT 01</span>
+            <div>
+              <h3 id="eventTitle">The first signal</h3>
+              <p id="eventDescription">A message arrives from a century ahead. The Temporal Archive opens its doors to
+                the world.</p>
+            </div>
+          </div>
+          <div class="timeline-console-foot"><span class="mono">TEMPORAL DISTANCE</span><strong id="distanceValue">100
+              YEARS TO ORIGIN</strong></div>
         </div>
       </div>
     </section>
 
     <section class="section protocol-section" id="protocol">
       <div class="shell">
-        <div class="protocol-head reveal"><div><span class="section-number">04 / HOW IT WORKS</span><p class="overline">FROM NOISE TO ARCHIVE</p><h2>How a message gets <span>from noise to you.</span></h2></div><p>A transparent three-stage process turns raw deep-space interference into a public record.</p></div>
+        <div class="protocol-head reveal">
+          <div><span class="section-number">04 / HOW IT WORKS</span>
+            <p class="overline">FROM NOISE TO ARCHIVE</p>
+            <h2>How a message gets <span>from noise to you.</span></h2>
+          </div>
+          <p>A transparent three-stage process turns raw deep-space interference into a public record.</p>
+        </div>
         <div class="protocol-steps">
-          <article class="protocol-step reveal"><span class="protocol-no">01 – RECEIVE</span><div class="protocol-icon">⌁</div><h3>Receive</h3><p>Deep-space receivers catch a signal with an impossible date and no known sender.</p><span class="protocol-line"></span></article>
-          <article class="protocol-step reveal"><span class="protocol-no">02 – DECODE</span><div class="protocol-icon">⌗</div><h3>Decode</h3><p>Researchers split it into files, translate fragments, and mark what is still uncertain.</p><span class="protocol-line"></span></article>
-          <article class="protocol-step reveal"><span class="protocol-no">03 – SHARE</span><div class="protocol-icon">◎</div><h3>Share</h3><p>Recovered messages go into a public record for anyone to explore and question.</p><span class="protocol-line"></span></article>
+          <article class="protocol-step reveal"><span class="protocol-no">01 – RECEIVE</span>
+            <div class="protocol-icon">⌁</div>
+            <h3>Receive</h3>
+            <p>Deep-space receivers catch a signal with an impossible date and no known sender.</p><span
+              class="protocol-line"></span>
+          </article>
+          <article class="protocol-step reveal"><span class="protocol-no">02 – DECODE</span>
+            <div class="protocol-icon">⌗</div>
+            <h3>Decode</h3>
+            <p>Researchers split it into files, translate fragments, and mark what is still uncertain.</p><span
+              class="protocol-line"></span>
+          </article>
+          <article class="protocol-step reveal"><span class="protocol-no">03 – SHARE</span>
+            <div class="protocol-icon">◎</div>
+            <h3>Share</h3>
+            <p>Recovered messages go into a public record for anyone to explore and question.</p><span
+              class="protocol-line"></span>
+          </article>
         </div>
       </div>
     </section>
@@ -223,7 +292,8 @@
           <span class="section-number">05 / WRITE BACK</span>
           <p class="overline">SEND A REPLY</p>
           <h2>They sent us a message. <em>Send one back.</em></h2>
-          <p>What should people in 2126 know about us? Keep it short. This is a simulation: nothing leaves your browser, and nothing is saved.</p>
+          <p>What should people in 2126 know about us? Keep it short. This is a simulation: nothing leaves your browser,
+            and nothing is saved.</p>
           <div class="reply-note"><span class="live-dot"></span> OUTGOING CHANNEL / READY</div>
 
           <div class="example-replies" aria-label="Example replies from the team">
@@ -246,12 +316,17 @@
         </div>
 
         <form class="reply-form reveal" id="replyForm">
-          <div class="form-head"><span class="mono">OUTGOING TRANSMISSION</span><span class="form-lock">● LOCAL SIMULATION</span></div>
+          <div class="form-head"><span class="mono">OUTGOING TRANSMISSION</span><span class="form-lock">● LOCAL
+              SIMULATION</span></div>
           <label for="replyName">YOUR NAME OR CALL SIGN</label>
-          <input id="replyName" name="name" type="text" maxlength="28" placeholder="e.g. VOICE FROM 2026" autocomplete="off" required />
+          <input id="replyName" name="name" type="text" maxlength="28" placeholder="e.g. VOICE FROM 2026"
+            autocomplete="off" required />
           <label for="replyMessage">YOUR MESSAGE TO 2126</label>
-          <textarea id="replyMessage" name="message" rows="5" maxlength="240" placeholder="What should the future remember about us?" required></textarea>
-          <div class="form-bottom"><span id="charCount">0 / 240</span><button class="button button-gold" id="replySubmitBtn" type="submit"><span class="btn-label">Send to 2126</span> <span aria-hidden="true">↗</span></button></div>
+          <textarea id="replyMessage" name="message" rows="5" maxlength="240"
+            placeholder="What should the future remember about us?" required></textarea>
+          <div class="form-bottom"><span id="charCount">0 / 240</span><button class="button button-gold"
+              id="replySubmitBtn" type="submit"><span class="btn-label">Send to 2126</span> <span
+                aria-hidden="true">↗</span></button></div>
           <p class="form-footnote">SIMULATION ONLY · NOTHING LEAVES YOUR BROWSER, AND NOTHING IS SAVED</p>
           <div class="reply-result" id="replyResult" role="status" aria-live="polite" hidden></div>
         </form>
@@ -269,7 +344,8 @@
         <p class="footer-tagline">The future is a message. The present is our reply.</p>
       </div>
       <div class="footer-team-col">
-        <p class="footer-concept">A fictional UI/UX concept for COGNEX Club, KVG College of Engineering: A Message from 2126.</p>
+        <p class="footer-concept">A fictional UI/UX concept for COGNEX Club, KVG College of Engineering: A Message from
+          2126.</p>
         <p class="footer-team-name">TEAM: PRIME'S SULLIA</p>
         <div class="footer-members">
           <span>SWASTHIK K.P. – 4KV25CS424</span>
@@ -288,16 +364,20 @@
   </footer>
 
   <div class="modal-backdrop" id="fileModal" aria-hidden="true">
-    <section class="file-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-describedby="modalBody">
-      <div class="modal-top"><span class="modal-label">RECOVERED TRANSMISSION / 2126</span><button class="modal-close" id="modalClose" type="button" aria-label="Close message">×</button></div>
+    <section class="file-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"
+      aria-describedby="modalBody">
+      <div class="modal-top"><span class="modal-label">RECOVERED TRANSMISSION / 2126</span><button class="modal-close"
+          id="modalClose" type="button" aria-label="Close message">×</button></div>
       <div class="modal-media" id="modalMedia" hidden><img id="modalImage" src="" alt="" decoding="async" /></div>
       <div class="modal-code mono" id="modalCode">FILE_001 / EARTH</div>
       <h2 id="modalTitle">The Last Blue Ocean.</h2>
       <p id="modalBody">Message content.</p>
       <div class="modal-quote" id="modalQuote">“The future is not fixed. It is being written by you.”</div>
-      <div class="modal-footer"><span class="mono" id="modalStatus">DECODE STATUS: PARTIAL</span><button class="text-link modal-done" id="modalDone" type="button">Return to archive ↗</button></div>
+      <div class="modal-footer"><span class="mono" id="modalStatus">DECODE STATUS: PARTIAL</span><button
+          class="text-link modal-done" id="modalDone" type="button">Return to archive ↗</button></div>
     </section>
   </div>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 </body>
+
 </html>
